@@ -1,7 +1,7 @@
 # Paho MQTT over Maps Memory Transport
 
 This standalone example artifact provides Paho MQTT 3.1/3.1.1 and MQTT 5 network
-factories for `shm` and `rdma`. It has its own POM and depends on Paho 1.2.5 and
+factories for `shm` and `rdma`. It has its own POM and depends on Gecko Paho 1.3.0 and
 `memory-transport`. The core transport POM, API, module descriptor and build remain
 independent of Paho. This is not a module of the root Maven build.
 
